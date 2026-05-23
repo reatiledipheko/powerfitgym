@@ -508,17 +508,13 @@ footer {
   color: rgba(255, 255, 255, 0.85);
 }
 
-/* =============================================
-   PROGRAMS PAGE
-   ============================================= */
 
-/* Each program takes up a full section */
 .program-section {
   padding: 60px 40px;
   border-bottom: 1px solid #1d1d1d;
 }
 
-/* Alternate sections have a slightly different background */
+
 .program-section:nth-child(even) {
   background-color: #0e0e0e;
 }
@@ -527,7 +523,6 @@ footer {
   border-bottom: none;
 }
 
-/* Icon box and title sit side by side */
 .program-hero {
   display: flex;
   align-items: flex-start;
@@ -535,7 +530,6 @@ footer {
   margin-bottom: 32px;
 }
 
-/* Red square holding the emoji icon */
 .program-icon-box {
   background-color: #c0392b;
   width: 60px;
@@ -614,11 +608,6 @@ footer {
   margin-top: 2px;
 }
 
-/* =============================================
-   MEMBERSHIP PAGE
-   ============================================= */
-
-/* Three plan cards sit side by side */
 .plans-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -626,7 +615,6 @@ footer {
   margin-top: 8px;
 }
 
-/* Each plan card */
 .plan-card {
   background-color: #161616;
   border: 1px solid #222222;
@@ -637,14 +625,11 @@ footer {
   display: flex;
   flex-direction: column;
 }
-
-/* The popular plan has a full red border */
 .plan-card.popular {
   border: 2px solid #c0392b;
   margin-top: -8px;
 }
-
-/* "Most Popular" badge */
+popular
 .badge {
   position: absolute;
   top: -1px;
@@ -659,7 +644,6 @@ footer {
   border-radius: 0 0 4px 4px;
 }
 
-/* Plan name */
 .plan-card h3 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 28px;
@@ -667,8 +651,6 @@ footer {
   color: #ffffff;
   margin-bottom: 10px;
 }
-
-/* Big price number */
 .plan-price {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 52px;
@@ -676,14 +658,10 @@ footer {
   line-height: 1;
   margin-bottom: 6px;
 }
-
-/* Smaller /month text next to price */
 .plan-price span {
   font-size: 18px;
   color: #666666;
 }
-
-/* Short tagline under price */
 .plan-tagline {
   font-size: 12px;
   color: #666666;
@@ -710,7 +688,6 @@ footer {
   line-height: 1.5;
 }
 
-/* Green tick for included features */
 .plan-features li::before {
   content: '✓';
   color: #2ecc71;
@@ -719,7 +696,6 @@ footer {
   flex-shrink: 0;
 }
 
-/* Grey cross for features not included */
 .plan-features li.excluded {
   color: #444444;
 }
@@ -728,8 +704,6 @@ footer {
   content: '✕';
   color: #444444;
 }
-
-/* Full width buttons inside plan cards */
 .plan-card .btn-red,
 .plan-card .btn-ghost {
   width: 100%;
@@ -737,7 +711,7 @@ footer {
   padding: 13px 0;
 }
 
-/* FAQ section background */
+FAQ section background 
 .faq-section {
   background-color: #0e0e0e;
   padding: 60px 40px;
@@ -753,7 +727,6 @@ footer {
   border-bottom: none;
 }
 
-/* Question text */
 .faq-item h4 {
   font-size: 15px;
   font-weight: 600;
@@ -763,8 +736,7 @@ footer {
   align-items: flex-start;
   gap: 12px;
 }
-
-/* Red square dot before each question */
+ Red square dot before each question 
 .faq-item h4::before {
   content: '';
   width: 6px;
@@ -774,8 +746,7 @@ footer {
   flex-shrink: 0;
   margin-top: 6px;
 }
-
-/* Answer text */
+Answer text 
 .faq-item p {
   font-size: 13px;
   color: #888888;
@@ -783,18 +754,12 @@ footer {
   padding-left: 18px;
 }
 
-/* =============================================
-   SIGN UP PAGE
-   ============================================= */
-
-/* Centers the form and limits its width */
 .signup-wrapper {
   max-width: 580px;
   margin: 0 auto;
   padding: 60px 20px;
 }
 
-/* The form card container */
 .form-card {
   background-color: #161616;
   border: 1px solid #222222;
@@ -803,7 +768,6 @@ footer {
   padding: 40px 36px;
 }
 
-/* Section headings inside the form */
 .form-card h2 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 24px;
@@ -811,13 +775,9 @@ footer {
   color: #ffffff;
   margin-bottom: 20px;
 }
-
-/* Each label and input pair */
 .form-group {
   margin-bottom: 18px;
 }
-
-/* Red label above each input */
 .form-group label {
   display: block;
   font-size: 10px;
@@ -827,8 +787,6 @@ footer {
   color: #c0392b;
   margin-bottom: 6px;
 }
-
-/* Style for text inputs, dropdowns and textareas */
 .form-group input,
 .form-group select,
 .form-group textarea {
@@ -844,20 +802,17 @@ footer {
   transition: border-color 0.2s;
 }
 
-/* Red border appears when a field is clicked */
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
   border-color: #c0392b;
 }
 
-/* Placeholder text colour */
 .form-group input::placeholder,
 .form-group textarea::placeholder {
   color: #444444;
 }
 
-/* Custom red arrow for dropdown menus */
 .form-group select {
   appearance: none;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c0392b' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
@@ -866,20 +821,16 @@ footer {
   cursor: pointer;
 }
 
-/* Message textarea can be resized vertically */
 .form-group textarea {
   resize: vertical;
   min-height: 100px;
 }
-
-/* Thin line dividing form sections */
 .form-divider {
   border: none;
   border-top: 1px solid #222222;
   margin: 28px 0;
 }
 
-/* Terms and conditions checkbox row */
 .checkbox-group {
   display: flex;
   align-items: flex-start;
@@ -903,25 +854,16 @@ footer {
   cursor: pointer;
 }
 
-/* Links inside the checkbox label */
 .checkbox-group label a {
   color: #c0392b;
   text-decoration: underline;
 }
-
-/* =============================================
-   CONTACT PAGE
-   ============================================= */
-
-/* Two column layout — info on left, form on right */
 .contact-wrapper {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 48px;
   align-items: start;
 }
-
-/* Headings for both columns */
 .contact-info h2,
 .contact-form h2 {
   font-family: 'Bebas Neue', sans-serif;
@@ -936,7 +878,6 @@ footer {
   color: #c0392b;
 }
 
-/* Each contact detail row (icon + text) */
 .info-item {
   display: flex;
   align-items: flex-start;
@@ -944,7 +885,6 @@ footer {
   margin-bottom: 24px;
 }
 
-/* Red square icon box */
 .info-icon {
   background-color: #c0392b;
   width: 42px;
@@ -957,7 +897,6 @@ footer {
   flex-shrink: 0;
 }
 
-/* Label above each contact detail */
 .info-text h4 {
   font-size: 11px;
   font-weight: 700;
@@ -995,13 +934,11 @@ footer {
   color: #888888;
 }
 
-/* Day name is slightly brighter than the time */
 .hours-table td:first-child {
   color: #cccccc;
   font-weight: 500;
 }
 
-/* Placeholder box where a map will go later */
 .map-placeholder {
   margin-top: 28px;
   background-color: #111111;
@@ -1021,18 +958,11 @@ footer {
   font-size: 28px;
 }
 
-/* =============================================
-   RESPONSIVE DESIGN
-   Makes the site look good on mobile phones
-   ============================================= */
 @media (max-width: 720px) {
 
-  /* Smaller navbar padding on mobile */
   .navbar {
     padding: 14px 20px;
   }
-
-  /* Smaller hero text on mobile */
   .hero {
     padding: 50px 20px;
   }
@@ -1040,13 +970,9 @@ footer {
   .hero h1 {
     font-size: 52px;
   }
-
-  /* Smaller section padding on mobile */
   .section {
     padding: 40px 20px;
   }
-
-  /* Smaller page header on mobile */
   .page-header {
     padding: 40px 20px;
   }
@@ -1054,69 +980,47 @@ footer {
   .page-header h1 {
     font-size: 42px;
   }
-
-  /* About section stacks into one column on mobile */
   .about-section {
     grid-template-columns: 1fr;
     padding: 40px 20px;
   }
 
-  /* Trainer cards stack into one column on mobile */
   .trainer-card {
     grid-template-columns: 1fr;
     padding: 28px 20px;
   }
 
-  /* Program sections have smaller padding on mobile */
   .program-section {
     padding: 40px 20px;
   }
-
-  /* Program details stack into one column on mobile */
   .program-details {
     grid-template-columns: 1fr;
   }
-
-  /* Membership plans stack into one column on mobile */
   .plans-grid {
     grid-template-columns: 1fr;
   }
-
-  /* Remove the upward shift on the popular card */
   .plan-card.popular {
     margin-top: 0;
   }
-
-  /* FAQ section smaller padding on mobile */
   .faq-section {
     padding: 40px 20px;
   }
-
-  /* Contact columns stack on mobile */
   .contact-wrapper {
     grid-template-columns: 1fr;
     gap: 40px;
   }
-
-  /* CTA strip stacks on mobile */
   .cta-strip {
     padding: 30px 20px;
     flex-direction: column;
     align-items: flex-start;
   }
-
-  /* Form card smaller padding on mobile */
   .form-card {
     padding: 28px 20px;
   }
-
-  /* Ghost button moves below red button on mobile */
   .btn-ghost {
     margin-left: 0;
     margin-top: 10px;
   }
-
-  /* Footer smaller padding on mobile */
   footer {
     padding: 18px 20px;
   }
