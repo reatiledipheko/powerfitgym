@@ -3,9 +3,6 @@
   padding: 0;
   box-sizing: border-box;
 }
-
-/* --- Body ---
-   Sets the default font, background and text colour */
 body {
   font-family: 'Barlow', sans-serif;
   background-color: #0a0a0a;
@@ -13,24 +10,14 @@ body {
   font-size: 15px;
   line-height: 1.7;
 }
-
-/* --- Links ---
-   Removes the default underline from all links */
 a {
   text-decoration: none;
   color: inherit;
 }
-
-/* --- Lists ---
-   Removes the default bullet points from all lists */
 ul {
   list-style: none;
 }
-
-/* =============================================
-   NAVIGATION BAR
-   Appears at the top of every page
-   ============================================= */
+NAVIGATION BAR
 .navbar {
   background-color: #0a0a0a;
   border-bottom: 2px solid #c0392b;
@@ -38,7 +25,7 @@ ul {
   align-items: center;
   justify-content: space-between;
   padding: 14px 40px;
-  /* Stays at the top when you scroll */
+  
   position: sticky;
   top: 0;
   z-index: 100;
@@ -46,27 +33,20 @@ ul {
   gap: 12px;
 }
 
-/* The PowerFit logo text */
 .logo {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 28px;
   letter-spacing: 2px;
   color: #ffffff;
 }
-
-/* The "Fit" part of the logo is red */
 .logo span {
   color: #c0392b;
 }
-
-/* The navigation links sit in a row */
 .nav-links {
   display: flex;
   gap: 24px;
   flex-wrap: wrap;
 }
-
-/* Style for each nav link */
 .nav-links a {
   color: #aaaaaa;
   font-size: 12px;
@@ -75,18 +55,11 @@ ul {
   text-transform: uppercase;
   transition: color 0.2s;
 }
-
-/* Link turns red when hovered or active (current page) */
 .nav-links a:hover,
 .nav-links a.active {
   color: #c0392b;
 }
-
-/* =============================================
-   BUTTONS
-   Three button styles used across the site
-   ============================================= */
-
+BUTTONS
 /* Red filled button */
 .btn-red {
   display: inline-block;
@@ -104,8 +77,6 @@ ul {
 .btn-red:hover {
   background-color: #a93226;
 }
-
-/* Transparent button with white border */
 .btn-ghost {
   display: inline-block;
   background-color: transparent;
@@ -125,8 +96,6 @@ ul {
   background-color: #ffffff;
   color: #0a0a0a;
 }
-
-/* White button with red text */
 .btn-white {
   display: inline-block;
   background-color: #ffffff;
@@ -143,8 +112,6 @@ ul {
 .btn-white:hover {
   opacity: 0.9;
 }
-
-/* Submit button used inside forms */
 .btn-submit {
   display: block;
   width: 100%;
@@ -165,18 +132,9 @@ ul {
 .btn-submit:hover {
   background-color: #a93226;
 }
-
-/* =============================================
-   REUSABLE SECTION STYLES
-   Used on multiple pages
-   ============================================= */
-
-/* Adds padding around page sections */
 .section {
   padding: 60px 40px;
 }
-
-/* Large heading for each section */
 .section-title {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 40px;
@@ -184,32 +142,20 @@ ul {
   color: #ffffff;
   margin-bottom: 6px;
 }
-
-/* The highlighted word in a section title */
 .section-title span {
   color: #c0392b;
 }
-
-/* Small red line shown under section titles */
 .divider {
   width: 44px;
   height: 3px;
   background-color: #c0392b;
   margin-bottom: 32px;
 }
-
-/* =============================================
-   PAGE HEADER
-   The dark banner at the top of inner pages
-   (Trainers, Programs, Membership etc.)
-   ============================================= */
 .page-header {
   background-color: #111111;
   border-bottom: 3px solid #c0392b;
   padding: 60px 40px;
 }
-
-/* Small red label above the page title */
 .page-tag {
   font-size: 11px;
   letter-spacing: 3px;
@@ -218,8 +164,6 @@ ul {
   font-weight: 600;
   margin-bottom: 10px;
 }
-
-/* Main page title */
 .page-header h1 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 58px;
@@ -229,23 +173,17 @@ ul {
   margin-bottom: 14px;
 }
 
-/* Highlighted word in page title */
+
 .page-header h1 span {
   color: #c0392b;
 }
 
-/* Short description under the page title */
 .page-header p {
   font-size: 14px;
   color: #888888;
   max-width: 560px;
   line-height: 1.8;
 }
-
-/* =============================================
-   FOOTER
-   Appears at the bottom of every page
-   ============================================= */
 footer {
   background-color: #0a0a0a;
   border-top: 2px solid #1a1a1a;
@@ -254,18 +192,11 @@ footer {
   font-size: 12px;
   color: #555555;
 }
-
-/* =============================================
-   HOME PAGE — HERO SECTION
-   The big banner at the top of the homepage
-   ============================================= */
 .hero {
   background-color: #111111;
   border-bottom: 3px solid #c0392b;
   padding: 80px 40px;
 }
-
-/* Small red label above the headline */
 .hero-tag {
   font-size: 11px;
   letter-spacing: 3px;
@@ -274,21 +205,15 @@ footer {
   font-weight: 600;
   margin-bottom: 12px;
 }
-
-/* Big bold headline */
 .hero h1 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 76px;
   line-height: 1;
   color: #ffffff;
 }
-
-/* Highlighted word in headline */
 .hero h1 span {
   color: #c0392b;
 }
-
-/* Short description under the headline */
 .hero p {
   font-size: 15px;
   color: #888888;
@@ -296,55 +221,35 @@ footer {
   line-height: 1.8;
   margin: 18px 0 32px;
 }
-
-/* =============================================
-   HOME PAGE — STATS BAR
-   The row of numbers (500+ Members etc.)
-   ============================================= */
 .stats-bar {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-  /* 1px gap shows the red background as divider lines */
   gap: 1px;
   background-color: #c0392b;
   border-bottom: 3px solid #c0392b;
 }
-
-/* Each individual stat box */
 .stat {
   background-color: #141414;
   padding: 28px 20px;
   text-align: center;
 }
-
-/* The big number (500+, 12 etc.) */
 .stat-number {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 46px;
   color: #c0392b;
   line-height: 1;
 }
-
-/* The label below the number (Members, Trainers etc.) */
-.stat-label {
   font-size: 10px;
   color: #666666;
   letter-spacing: 2px;
   text-transform: uppercase;
   margin-top: 4px;
 }
-
-/* =============================================
-   HOME PAGE — PROGRAMS GRID
-   The 4 program cards on the homepage
-   ============================================= */
 .programs-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 18px;
 }
-
-/* Each program card */
 .program-card {
   background-color: #161616;
   border: 1px solid #222222;
@@ -357,14 +262,10 @@ footer {
 .program-card:hover {
   border-top-color: #e74c3c;
 }
-
-/* Emoji icon at the top of each card */
 .program-icon {
   font-size: 32px;
   margin-bottom: 14px;
 }
-
-/* Program name */
 .program-card h3 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 22px;
@@ -372,18 +273,11 @@ footer {
   color: #ffffff;
   margin-bottom: 10px;
 }
-
-/* Program description */
 .program-card p {
   font-size: 13px;
   color: #888888;
   line-height: 1.7;
 }
-
-/* =============================================
-   HOME PAGE — ABOUT SECTION
-   Two column layout with text and a number
-   ============================================= */
 .about-section {
   background-color: #111111;
   padding: 60px 40px;
@@ -392,8 +286,6 @@ footer {
   gap: 48px;
   align-items: center;
 }
-
-/* Left column heading */
 .about-text h2 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 40px;
@@ -405,16 +297,12 @@ footer {
 .about-text h2 span {
   color: #c0392b;
 }
-
-/* Left column paragraph */
 .about-text p {
   font-size: 14px;
   color: #999999;
   line-height: 1.8;
   margin-top: 16px;
 }
-
-/* List of features with red dot bullets */
 .feature-list {
   margin-top: 22px;
   display: flex;
@@ -429,8 +317,6 @@ footer {
   font-size: 14px;
   color: #cccccc;
 }
-
-/* Red dot before each list item */
 .feature-list li::before {
   content: '';
   width: 8px;
@@ -439,8 +325,6 @@ footer {
   border-radius: 50%;
   flex-shrink: 0;
 }
-
-/* Right column dark box with big number */
 .about-visual {
   background-color: #1a1a1a;
   border: 1px solid #222222;
@@ -448,8 +332,6 @@ footer {
   padding: 40px 28px;
   text-align: center;
 }
-
-/* The big "8+" number */
 .about-visual .big-number {
   font-family: 'Bebas Neue', sans-serif;
   font-size: 88px;
@@ -465,11 +347,6 @@ footer {
   margin-top: 10px;
   line-height: 1.8;
 }
-
-/* =============================================
-   HOME PAGE — CTA BANNER
-   The red call-to-action strip at the bottom
-   ============================================= */
 .cta-banner {
   background-color: #c0392b;
   padding: 60px 40px;
@@ -489,12 +366,6 @@ footer {
   color: rgba(255, 255, 255, 0.85);
   margin-bottom: 30px;
 }
-
-/* =============================================
-   TRAINERS PAGE
-   ============================================= */
-
-/* Each trainer row */
 .trainer-card {
   display: grid;
   grid-template-columns: 110px 1fr;
@@ -503,8 +374,6 @@ footer {
   padding: 40px;
   border-bottom: 1px solid #1d1d1d;
 }
-
-/* Alternate rows have a slightly different background */
 .trainer-card:nth-child(even) {
   background-color: #0e0e0e;
 }
@@ -512,8 +381,6 @@ footer {
 .trainer-card:last-child {
   border-bottom: none;
 }
-
-/* Circular avatar with initials */
 .avatar {
   width: 96px;
   height: 96px;
@@ -527,8 +394,6 @@ footer {
   flex-shrink: 0;
   border: 3px solid #c0392b;
 }
-
-/* Different background colours for each avatar */
 .av-1 { background-color: #7a1f1f; }
 .av-2 { background-color: #2a1515; }
 .av-3 { background-color: #1a1a1a; }
@@ -569,7 +434,6 @@ footer {
   margin-bottom: 16px;
 }
 
-/* Each individual tag pill */
 .tag {
   font-size: 10px;
   letter-spacing: 1.5px;
@@ -580,8 +444,6 @@ footer {
   padding: 5px 12px;
   border-radius: 2px;
 }
-
-/* Certification line with red dot */
 .certification {
   font-size: 12px;
   color: #666666;
