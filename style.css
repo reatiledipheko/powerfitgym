@@ -934,11 +934,12 @@ footer {
 
 /* The form card container */
 .form-card {
-  background-color: #161616;
-  border: 1px solid #222222;
-  border-top: 3px solid #c0392b;
-  border-radius: 4px;
-  padding: 40px 36px;
+  width: 90%;
+  max-width: 500px;
+  margin: 40px auto;
+  backgroup: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1)
 }
 
 /* Section headings inside the form */
@@ -980,6 +981,7 @@ footer {
   padding: 11px 14px;
   outline: none;
   transition: border-color 0.2s;
+  transition: 0.3s ease;
 }
 
 /* Red border appears when a field is clicked */
