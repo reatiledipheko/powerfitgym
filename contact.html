@@ -105,29 +105,30 @@
         <h2>SEND A <span style="color: var(--red);">MESSAGE</span></h2>
         <div class="divider"></div>
  
-        <div class="form-group">
+        <form class="contact-form">
+            <div class="input-group">
           <label for="contact-name">Your Name</label>
-          <input type="text" id="contact-name" name="name" placeholder="e.g. Kefilwe Dipheko" required />
+          <input type="text" placeholder="Your Name"> required/>
         </div>
  
-        <div class="form-group">
+        <div class="input-group">
           <label for="contact-email">Email Address</label>
-          <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+          <input type="email" placeholder="you@example.com" required />
         </div>
  
-        <div class="form-group">
+        <div class="input-group">
           <label for="contact-phone">Phone Number (optional)</label>
-          <input type="tel" id="contact-phone" name="phone" placeholder="+267 71 234 567" />
+          <input type="tel" placeholder="+267 71 234 567"/>
         </div>
  
-        <div class="form-group">
+        <div class="input-group">
           <label for="contact-subject">Subject</label>
-          <input type="text" id="contact-subject" name="subject" placeholder="e.g. Membership enquiry" required />
+          <input type="text" placeholder="e.g. Membership enquiry" required />
         </div>
  
-        <div class="form-group">
+        <div class="input-group">
           <label for="contact-message">Message</label>
-          <textarea id="contact-message" name="message" placeholder="Write your message here..." required></textarea>
+          <textarea placeholder="Write your message here..." rows="6" required></textarea>
         </div>
  
         <button type="submit" class="btn-submit">Send Message</button>
