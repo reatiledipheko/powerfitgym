@@ -1058,6 +1058,45 @@ footer {
   gap: 48px;
   align-items: start;
 }
+.contact-section  {
+  padding: 80px 20px;
+  backgroup: #111;
+  color: white;
+}
+.contact-container  {
+  max-width: 1200px;
+  margin: auto;
+  dispaly: flex;
+  gap: 40px:
+  align-item: stretch;
+  justify-contect: center;
+  flex-wrap: wrap;
+}
+.contact-info  {
+  font-size:40px;
+  margin-bottom: 20px;
+  color: #ff6600
+}
+.contact-info p {
+  line-height: 1,7;
+  font-size: 16px;
+}
+.info-box {
+  margin-top: 30px;
+}
+.info-box p {
+  margin-bottome: 15px;
+  font-size: 16px;
+}
+FORM
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  background: #1c1c1c;
+  padding: 35px;
+  borger-radius: 15px;
+  box-shadow: 0 5px 20px rgba (0,0,0,0.4);
+}
 
 /* Headings for both columns */
 .contact-info h2,
